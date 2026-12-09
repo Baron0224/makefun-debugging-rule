@@ -24,7 +24,6 @@ def main() -> None:
     with open(OUTPUT_PATH, "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
     os.chmod(OUTPUT_PATH, 0o644)
-    os.chmod(OUTPUT_DIR, 0o755)
 
 
 if __name__ == "__main__":
